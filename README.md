@@ -9,7 +9,6 @@
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=berk0-07&label=Profil+ziyaret%C3%A7isi&color=0969da&style=flat-square" alt="Ziyaretçi sayacı" />
-<a href="https://github.com/berk0-07?tab=followers"><img src="https://img.shields.io/github/followers/berk0-07?label=Takip%C3%A7i&style=flat-square&logo=github&color=2da44e" alt="Takipçi" /></a>
 <a href="https://github.com/berk0-07?tab=repositories"><img src="https://img.shields.io/badge/Repolar%C4%B1m-g%C3%B6z%20at-d4a72c?style=flat-square&logo=github" alt="Repolarım" /></a>
 <a href="https://github.com/berk0-07"><img src="https://img.shields.io/badge/Takip%20et-berk0--07-2da44e?style=flat-square&logo=github" alt="Takip et" /></a>
 
